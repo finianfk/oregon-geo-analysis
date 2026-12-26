@@ -1,0 +1,31 @@
+#scene { position: absolute; inset: 0; }
+#scene canvas { display: block; }
+#panel a { color: var(--accent); }
+.h { margin: 0 0 6px; font-size: 11px; text-transform: uppercase; letter-spacing: 0.8px; color: var(--accent); }
+#overview { width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); cursor: crosshair; background: #0b0e13; display: block; }
+.presets { grid-template-columns: 1fr 1fr 1fr; margin: 8px 0 4px; }
+.presets .fly { padding: 6px 4px; font-size: 11.5px; }
+.seg { margin-top: 8px; }
+.caveat { color: #ffb4a2; }
+
+#legend .band { display: grid; grid-template-columns: 12px 1fr auto; gap: 6px; align-items: start; margin: 3px 0; color: var(--muted); font-size: 11.5px; }
+#legend .band i { width: 12px; height: 12px; border-radius: 2px; margin-top: 1px; }
+#legend .band b { color: var(--fg); font-weight: 500; }
+#legend .band .d { font-variant-numeric: tabular-nums; white-space: nowrap; }
+#legend .col { color: var(--accent); font-size: 11px; text-transform: uppercase; letter-spacing: 0.6px; margin: 10px 0 2px; }
+#legend .col:first-of-type { margin-top: 4px; }
+#legend .skip { color: var(--muted); font-size: 11px; font-style: italic; margin-top: 3px; }
+#legend { max-height: calc(100vh - 60px); width: 300px; }
+
+#tip {
+  position: absolute; z-index: 4; pointer-events: none; max-width: 320px;
+  background: rgba(14, 17, 22, 0.95); border: 1px solid var(--line); border-radius: 6px;
+  padding: 7px 9px; font-size: 12px; line-height: 1.45;
+}
+#tip b { color: #ffd6a5; }
+#tip .m { color: var(--muted); }
+#status {
+  position: absolute; top: 14px; left: 50%; transform: translateX(-50%); z-index: 3;
+  background: var(--bg); border: 1px solid var(--line); border-radius: 20px; padding: 6px 14px; font-size: 12.5px;
+}
+#status:empty { display: none; }

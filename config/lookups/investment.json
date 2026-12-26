@@ -1,0 +1,60 @@
+{
+  "as_of": "2026-12-20",
+  "about": "Hand-curated money flows, jobs and local-revenue facts for Oregon geothermal, each with a source. Estimates are labelled as estimates.",
+  "timeline": [
+    {"date": "2010", "kind": "public", "usd": 102200000, "label": "DOE loan-guarantee offer for Neal Hot Springs (conditional commitment)",
+     "source": {"title": "U.S. Geothermal: $102.2M conditional loan guarantee", "url": "https://www.newsfilecorp.com/release/533/U.S-Geothermal-Inc.-Offered-Conditional-Commitment-of-102.2-Million-Loan-Guarantee-for-Construction-of-Neal-Hot-Springs"}},
+    {"date": "2012", "kind": "public", "usd": 10000000, "label": "Oregon Business Energy Tax Credit for Neal Hot Springs (maximum, sold by the developer)",
+     "source": {"title": "ThinkGeoEnergy: U.S. Geothermal completes sale of Oregon BETC", "url": "https://www.thinkgeoenergy.com/u-s-geothermal-completes-sale-of-oregon-business-energy-tax-credit/"}},
+    {"date": "2012", "kind": "milestone", "label": "Neal Hot Springs (22 MW) starts selling power to Idaho Power",
+     "source": {"title": "Renewable Energy World: Neal Hot Springs", "url": "https://www.renewableenergyworld.com/baseload/neal-hot-springs-promises-oregon-commercial-geothermal-power/"}},
+    {"date": "2024-12", "kind": "public", "usd": 20000000, "label": "DOE grant to Mazama Energy for a superhot-rock EGS test at Newberry",
+     "source": {"title": "KTVZ: Mazama receives $20M DOE grant (Dec 20, 2024)", "url": "https://ktvz.com/news/business/2024/12/20/mazama-energy-receives-20-million-dept-of-energy-grant-to-test-super-hot-rock-geothermal-system-at-newberry-volcano/"}},
+    {"date": "2025-06", "kind": "milestone", "label": "54 MW geothermal grid-connection request filed with BPA (G1078, Deschutes County)",
+     "source": {"title": "BPA Interconnection Request Queue", "url": "https://www.bpa.gov/energy-and-services/transmission/interconnection"}},
+    {"date": "2025-07", "kind": "lease", "usd": 430518, "label": "BLM lease sale: 2 parcels near Vale (5,235 acres) to Ormat",
+     "source": {"title": "BLM: Oregon geothermal lease sale nets more than $430,000", "url": "https://www.blm.gov/press-release/blm-geothermal-leases-oregon-sale-net-more-430000"}},
+    {"date": "2026-05", "kind": "milestone", "label": "215.6 MW geothermal grid-connection request filed with BPA (G1096, La Pine 230 kV)",
+     "source": {"title": "BPA Interconnection Request Queue", "url": "https://www.bpa.gov/energy-and-services/transmission/interconnection"}},
+    {"date": "2026-08", "kind": "lease", "usd": 1155706, "label": "BLM lease sale: 2 Mt. Hood NF parcels (~9,622 acres)",
+     "source": {"title": "BLM: Oregon geothermal lease sale nets more than $1 million", "url": "https://www.blm.gov/press-release/blm-geothermal-lease-sale-oregon-nets-more-1-million"}},
+    {"date": "2026-09", "kind": "private", "usd": 135000000, "label": "Mazama Energy raises $135 million to keep drilling at Newberry",
+     "source": {"title": "Redmond Spokesman (Sep 18, 2026)", "url": "https://redmondspokesman.com/2026/09/18/mazama-energy-raises-135m-for-newberry-geothermal-project/"}},
+    {"date": "2026-09", "kind": "milestone", "label": "DOE selects Quaise (Project Obsidian, Newberry) and Oriah Geothermal (eastern Oregon) for funding",
+     "source": {"title": "ThinkGeoEnergy: DOE $99M for EGS field tests and exploration drilling", "url": "https://www.thinkgeoenergy.com/us-doe-announces-99m-funding-for-enhanced-geothermal-field-tests-and-exploration-drilling/"}},
+    {"date": "2026-09", "kind": "milestone", "label": "Hexagon Energy and Weyerhaeuser agree to explore ~145,000 acres in OR and WA",
+     "source": {"title": "OPB (Sep 10, 2026)", "url": "https://www.opb.org/article/2026/09/10/hexagon-energy-geothermal-plans/"}}
+  ],
+  "jobs": {
+    "facts": [
+      {"title": "Neal Hot Springs (22 MW, Malheur County)", "text": "About 150 construction jobs and 12–20 permanent jobs, by company and press estimates.",
+       "sources": [{"title": "Portland Bolt project page", "url": "https://www.portlandbolt.com/about/projects/power-and-energy/neal-hot-springs-geothermal-area/"},
+                   {"title": "Oregon Business Report (2013)", "url": "https://oregonbusinessreport.com/2013/03/whos-hiring-in-oregon-where-the-jobs-are/"}]},
+      {"title": "Mazama Energy (Newberry)", "text": "Works with more than 40 businesses and contractors, many in south Deschutes County, and is hiring in Central Oregon.",
+       "sources": [{"title": "KTVZ: DOE grant announcement (Dec 2024)", "url": "https://ktvz.com/news/business/2024/12/20/mazama-energy-receives-20-million-dept-of-energy-grant-to-test-super-hot-rock-geothermal-system-at-newberry-volcano/"},
+                   {"title": "Mazama Energy careers", "url": "https://mazamaenergy.com/careers"}]},
+      {"title": "Oregon Tech (Klamath Falls)", "text": "Geothermal heat and power save the campus about $1.4 million a year; its two small plants make about 8.3 GWh a year, worth nearly $0.5 million.",
+       "sources": [{"title": "Oregon Tech: geothermal CHP plant dedication", "url": "https://www.oit.edu/news/oregons-first-geothermal-combined-heat-and-power-plant-dedication"},
+                   {"title": "Energy Trust of Oregon blog", "url": "https://blog.energytrust.org/oregon-tech-first-in-the-nation-to-power-campus-with-onsite-renewable-energy/"}]}
+    ],
+    "rule_of_thumb": {"permanent_per_mw": 1.7, "construction_person_years_per_mw": 6.4, "total_multiplier": 2.5,
+      "text": "Geothermal Energy Association industry survey: about 1.7 permanent jobs and 6.4 person-years of construction and manufacturing work per MW; about 2.5× that once suppliers and local spending are counted. Older (2004–2010) figures, used here only for rough estimates.",
+      "source": {"title": "GEA: Green Jobs Through Geothermal Energy (2010)", "url": "https://www.geothermal.org/sites/default/files/2021-02/Green_Jobs_Through_Geothermal_Energy.pdf"}}
+  },
+  "local_revenue": {
+    "federal_split": {"state": 0.5, "county": 0.25, "federal": 0.25,
+      "text": "Bonus bids, rents and royalties from federal geothermal leases are split 50% to the State of Oregon, 25% to the county where the lease lies, and 25% to the U.S. Treasury.",
+      "source": {"title": "30 U.S.C. § 1019 (Geothermal Steam Act, as amended 2005)", "url": "https://www.govinfo.gov/link/uscode/30/1019"}},
+    "property_tax": {
+      "text": "A plant pays property tax to the taxing districts where it sits (county, schools, fire and others). Oregon also lets counties offer abatements through enterprise zones and the Strategic Investment Program. Published tax figures for Neal Hot Springs weren't found, so no amount is shown.",
+      "source": {"title": "ORS chapter 285C (enterprise zones; Strategic Investment Program)", "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors285C.html"}},
+    "state_tax": {
+      "text": "Operating plants with Oregon sales above $1 million also pay the Corporate Activity Tax; estimates are on each plant card.",
+      "source": {"title": "Oregon DOR: Corporate Activity Tax", "url": "https://www.oregon.gov/dor/programs/businesses/Pages/corporate-activity-tax.aspx"}}
+  },
+  "sage_grouse": {
+    "text": "Under BLM's Oregon sage-grouse plan, priority habitat (PHMA) is open to fluid-mineral leasing, including geothermal, only with a no-surface-occupancy stipulation, and leasing is steered outside PHMA and general habitat (GHMA) first. The plan was amended in 2019 and again in 2025, so check the current record of decision for exact terms.",
+    "sources": [{"title": "BLM: Oregon Greater Sage-Grouse Approved RMP Amendment", "url": "https://www.blm.gov/sites/default/files/greater_sage-grouse_rmp_amendment.pdf"},
+                {"title": "BLM OR sage-grouse habitat management areas (2025 layer)", "url": "https://services1.arcgis.com/KbxwQRRfWyEYLgp4/arcgis/rest/services/BLM_OR_Greater_Sage_Grouse_General_and_Priority_Habitat_Management_Area_Polygon_Hub/FeatureServer/0"}]
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "as_of": "2026-12-20",
+  "about": "Hand-curated status of Oregon geothermal leases and announced plans, from BLM, Forest Service, DOGAMI and news sources. Each project lists its sources. The likelihood tier is a judgment from the project's stage, not a statistical probability.",
+  "tiers": [
+    {
+      "id": "drilling",
+      "rank": 1,
+      "label": "Drilling now",
+      "color": "#0b4a5c",
+      "means": "Ground already broken: wells drilled or a rig on site in 2026."
+    },
+    {
+      "id": "approved",
+      "rank": 2,
+      "label": "Approved to drill",
+      "color": "#0a7186",
+      "means": "A federal drilling plan or state well permit is issued, but no rig yet."
+    },
+    {
+      "id": "leased_active",
+      "rank": 3,
+      "label": "Leased by an active developer",
+      "color": "#3c97a8",
+      "means": "Leased by a company that already runs geothermal plants nearby; no drilling plan filed yet."
+    },
+    {
+      "id": "leased_quiet",
+      "rank": 4,
+      "label": "Leased, no public plan",
+      "color": "#8cc3cc",
+      "means": "Leased (or bids accepted), but no drilling plan or developer announcement is public."
+    },
+    {
+      "id": "proposed",
+      "rank": 5,
+      "label": "Proposed for leasing",
+      "color": "#bcd9de",
+      "means": "Nominated for leasing and under agency review; nothing is leased yet."
+    }
+  ],
+  "unmapped": [
+    {
+      "name": "Hexagon Energy \u00d7 Weyerhaeuser timberlands",
+      "tier": "proposed",
+      "summary": "An agreement to explore about 145,000 acres of Weyerhaeuser timberland in Oregon and Washington, with up to 3 GW of potential. The sites are still in exploration, so no locations are public.",
+      "sources": [
+        {
+          "title": "OPB (Sep 10, 2026)",
+          "url": "https://www.opb.org/article/2026/09/10/hexagon-energy-geothermal-plans/"
+        }
+      ]
+    },
+    {
+      "name": "Oriah Geothermal, eastern Oregon",
+      "tier": "proposed",
+      "summary": "Selected in September 2026 for DOE exploration-drilling funding: temperature-gradient wells first, then a reservoir-depth well. The site hasn't been named.",
+      "sources": [
+        {
+          "title": "ThinkGeoEnergy: DOE announces $99M for EGS field tests and exploration drilling",
+          "url": "https://www.thinkgeoenergy.com/us-doe-announces-99m-funding-for-enhanced-geothermal-field-tests-and-exploration-drilling/"
+        }
+      ]
+    }
+  ],
+  "drill_profiles": {
+    "quaise_obsidian": {
+      "title": "Project Obsidian",
+      "developer": "Quaise Energy",
+      "place": "South flank of Newberry Volcano, Deschutes County",
+      "badge": "Drilling now: conventional confirmation well",
+      "phase_now": 0,
+      "conventional_depth_m": 4572,
+      "conventional_depth_label": "~15,000 ft (4.6 km)",
+      "target_temp_label": "300\u2013500 \u00b0C superhot rock",
+      "facts": [
+        [
+          "Rig",
+          "Nabors PACE-B land rig (Nabors is also a Quaise investor)"
+        ],
+        [
+          "Phase I",
+          "50 MW; the company talks of growing the site to 250 MW and beyond"
+        ],
+        [
+          "Power buyer",
+          "Google agreed in Nov 2026 to buy the 50 MW, flowing as early as 2030"
+        ],
+        [
+          "Funding",
+          "$180M Series B (Aug 2026), including $35M from Nabors; DOE next-generation geothermal selection (Sep 2026)"
+        ]
+      ],
+      "steps": [
+        {
+          "label": "Conventional drill",
+          "when": "Now",
+          "caption": "A conventional rig is drilling the confirmation well toward ~15,000 ft (4.6 km), through the volcanic layers into hot basement rock. This proves the heat before the new technology is brought in."
+        },
+        {
+          "label": "Millimeter-wave",
+          "when": "Planned (as early as 2027)",
+          "caption": "Below the conventional hole, a gyrotron at the surface sends a millimeter-wave beam down a metal waveguide. The beam heats the rock until it melts and vaporizes; a purge gas carries the vapor back up. Nothing touches the rock, so there is no bit to wear out in hard, hot rock."
+        },
+        {
+          "label": "Superhot loop",
+          "when": "First heat targeted 2027",
+          "caption": "Water pumped into rock at 300\u2013500 \u00b0C turns supercritical (above 374 \u00b0C), carrying several times more energy per well than an ordinary geothermal well."
+        },
+        {
+          "label": "Power",
+          "when": "Target 2030",
+          "caption": "Phase I: 50 MW, sold to Google under a November 2026 agreement. Electricity could flow as early as 2030."
+        }
+      ],
+      "timeline": [
+        {
+          "when": "Jul 2025",
+          "text": "Quaise drills a record ~100\u2013118 m into granite in Central Texas with millimeter waves, its first field test outside the lab.",
+          "state": "done"
+        },
+        {
+          "when": "2026",
+          "text": "BLM approves the Geothermal Drilling Operations Plan (categorical exclusion).",
+          "state": "done"
+        },
+        {
+          "when": "Aug 2026",
+          "text": "$180M Series B, including $35M from drilling contractor Nabors.",
+          "state": "done"
+        },
+        {
+          "when": "Sep 2026",
+          "text": "Conventional drilling of the ~15,000 ft confirmation well begins; DOE selects Quaise for next-generation geothermal funding.",
+          "state": "now"
+        },
+        {
+          "when": "Nov 2026",
+          "text": "Google agrees to buy 50 MW of superhot geothermal power from the project.",
+          "state": "done"
+        },
+        {
+          "when": "2027",
+          "text": "Targets: first thermal energy, and millimeter-wave drilling at the site as early as this year.",
+          "state": "next"
+        },
+        {
+          "when": "2030",
+          "text": "Target: Phase I commercial operation, 50 MW.",
+          "state": "next"
+        }
+      ],
+      "tech": {
+        "title": "How millimeter-wave drilling works",
+        "points": [
+          "A gyrotron, the same kind of high-power microwave source used to heat fusion plasmas, makes a beam of millimeter waves.",
+          "A metal waveguide carries the beam down the hole. The rock at the bottom melts and vaporizes, and a purge gas blows the vapor and ash back to the surface.",
+          "No drill bit touches the rock, so hard, hot basement rock that wears out conventional bits is the target, not the obstacle.",
+          "The idea grew out of MIT fusion research (Paul Woskov). Quaise expects the melted rock to leave a glassy wall that could reduce casing, but that is still unproven in the field."
+        ],
+        "record": "Field record so far: about 100\u2013118 m in granite (Texas, 2025). A gyrotron with about 10\u00d7 more power is planned."
+      },
+      "sources": [
+        {
+          "title": "Bend Bulletin: Quaise begins drilling south of Newberry (Sep 22, 2026)",
+          "url": "https://bendbulletin.com/2026/09/22/quaise-begins-drilling-for-geothermal-energy-south-of-newberry/"
+        },
+        {
+          "title": "KLCC: Google deal to buy superhot geothermal from Central Oregon (Nov 17, 2026)",
+          "url": "https://www.klcc.org/environment/2026-11-17/google-quaise-energy-newberry-volcano-superhot-rock-geothermal-deal"
+        },
+        {
+          "title": "Canary Media: Google bets on superhot geothermal in Oregon",
+          "url": "https://www.canarymedia.com/articles/geothermal/google-superhot-geothermal-oregon-data-centers"
+        },
+        {
+          "title": "Canary Media: Quaise looks to advance superhot power plant in Oregon",
+          "url": "https://www.canarymedia.com/articles/geothermal/quaise-superhot-geothermal-power-plant-oregon"
+        },
+        {
+          "title": "Nabors Industries 8-K (SEC, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001163739/000110465926105673/tm2624844d1_ex99-1.htm"
+        },
+        {
+          "title": "MIT Energy Initiative: Quaise demonstrates drilling technology in the field",
+          "url": "https://energy.mit.edu/news/mitei-spinout-quaise-energy-successfully-demonstrates-their-geothermal-energy-drilling-technology-in-the-field/"
+        },
+        {
+          "title": "IEEE Spectrum: Quaise and the gyrotron",
+          "url": "https://spectrum.ieee.org/geothermal-energy-gyrotron-quaise"
+        },
+        {
+          "title": "OSTI: MIT millimeter-wave drilling final report (2013)",
+          "url": "https://www.osti.gov/biblio/1169951"
+        },
+        {
+          "title": "BLM Prineville District: categorical exclusion and decision record",
+          "url": "https://www.blm.gov/announcement/prineville-district-issues-categorical-exclusion-and-decision-record"
+        }
+      ]
+    }
+  }
+}

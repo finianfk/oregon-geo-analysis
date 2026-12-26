@@ -1,0 +1,13 @@
+# Installed on top of Anaconda via `python3 -m venv --system-site-packages .venv`
+geopandas>=1.0
+pyogrio>=0.9
+shapely>=2.0
+pyproj>=3.6
+pandas>=2.0
+numpy>=1.26
+scipy>=1.11
+requests>=2.31
+matplotlib>=3.8
+pillow>=10.0
+rasterio>=1.4
+affine==2.4.0   # affine 3.0.x breaks rasterio 1.4.1 transforms

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Oregon Geothermal – Layer Cake</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="cake.css" />
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three/three.module.min.js" } }
+  </script>
+</head>
+<body>
+  <div id="scene"></div>
+
+  <aside id="panel">
+    <header>
+      <button id="panel-toggle" aria-label="Show or hide controls">☰</button>
+      <h1>Layer Cake</h1>
+      <p class="sub">One slice of Oregon, cut out with the rock layers underneath · <a href="index.html">← 3D map</a></p>
+    </header>
+
+    <section class="block">
+      <h3 class="h">Pick a slice</h3>
+      <canvas id="overview" width="560" height="300" aria-label="Oregon overview: click to move the slice"></canvas>
+      <p class="note">Click or drag on the map to move the slice.</p>
+      <div class="row presets">
+        <button class="fly" data-preset="newberry">Newberry</button>
+        <button class="fly" data-preset="sisters">Three Sisters</button>
+        <button class="fly" data-preset="alvord">Alvord</button>
+        <button class="fly" data-preset="klamath">Klamath Falls</button>
+        <button class="fly" data-preset="coast">Coos Bay</button>
+        <button class="fly" data-preset="johnday">John Day</button>
+      </div>
+      <label>Slice size <span id="size-val"></span>
+        <input id="size" type="range" min="10" max="120" step="5" value="40" />
+      </label>
+      <label>Cake depth (below sea level) <span id="depth-val"></span>
+        <input id="depth" type="range" min="2" max="10" step="0.5" value="6" />
+      </label>
+      <label>Vertical exaggeration <span id="vex-val"></span>
+        <input id="vex" type="range" min="1" max="6" step="0.5" value="2" />
+      </label>
+    </section>
+
+    <section class="block">
+      <label>Top of the cake
+        <select id="drape">
+          <option value="satellite">Satellite – Esri World Imagery (online)</option>
+          <option value="hillshade">Hillshade – bundled DEM (offline)</option>
+          <option value="heat">Heat gradient over hillshade</option>
+        </select>
+      </label>
+      <div class="seg" role="group" aria-label="Wall coloring">
+        <button id="walls-lith" class="active">Rock layers</button>
+        <button id="walls-temp">Temperature</button>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="row">
+        <button class="fly" data-view="oblique">Oblique</button>
+        <button class="fly" data-view="top">Top</button>
+        <button class="fly" data-view="side">Side (from south)</button>
+        <button class="fly" data-view="under">Underside</button>
+      </div>
+      <div class="row" style="margin-top:6px">
+        <button class="fly" id="spin">Auto-spin: off</button>
+        <button class="fly" id="explode">Separate layers: off</button>
+      </div>
+      <p class="note">Drag to rotate freely in any direction, including upside down. Scroll to zoom. Right-drag to pan.</p>
+    </section>
+
+    <section class="block">
+      <p class="note caveat">
+        The layers come from regional Macrostrat columns (one stack of rock units per area). Each unit's thickness
+        is the middle of its published range, and depths are measured down from a smoothed ground surface. Layers
+        are flat inside each column area and step where a slice crosses into another column. Treat this as an
+        illustration, not a geologic model. Temperatures use each column's median apparent gradient.
+      </p>
+    </section>
+  </aside>
+
+  <aside id="legend"></aside>
+  <div id="tip" class="hidden"></div>
+  <div id="status">Loading…</div>
+  <script type="module" src="cake.js"></script>
+</body>
+</html>

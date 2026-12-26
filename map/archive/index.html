@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Oregon Geothermal – 3D Layer Map</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="vendor/deck-9.1.14.min.js"></script>
+</head>
+<body>
+  <div id="map"></div>
+
+  <aside id="panel">
+    <header>
+      <button id="panel-toggle" aria-label="Show or hide controls">☰</button>
+      <h1>Oregon Geothermal</h1>
+      <p class="sub">3D spatial layer map · phase 1 inputs</p>
+    </header>
+
+    <section class="block">
+      <div class="seg" role="group" aria-label="View mode">
+        <button id="mode-surface" class="active">Surface</button>
+        <button id="mode-flip">Flip ⤵ Underground</button>
+      </div>
+      <p id="mode-note" class="note"></p>
+    </section>
+
+    <section class="block" id="surface-controls">
+      <label>Base map
+        <select id="basemap">
+          <option value="eox">Satellite – Sentinel-2 (EOX, online)</option>
+          <option value="esri">Satellite – Esri World Imagery (online)</option>
+          <option value="hillshade">Hillshade – bundled DEM (offline)</option>
+        </select>
+      </label>
+      <label>Terrain exaggeration <span id="terrain-exag-val"></span>
+        <input id="terrain-exag" type="range" min="1" max="6" step="0.5" value="2.5" />
+      </label>
+    </section>
+
+    <section class="block hidden" id="flip-controls">
+      <label>Depth exaggeration <span id="depth-exag-val"></span>
+        <input id="depth-exag" type="range" min="2" max="40" step="1" value="12" />
+      </label>
+      <label>Heat slice at depth <span id="slice-val"></span>
+        <input id="slice-depth" type="range" min="0" max="6000" step="250" value="2000" />
+      </label>
+      <label>Color rock stacks by
+        <select id="stack-color">
+          <option value="lith">Rock type</option>
+          <option value="temp">Estimated temperature</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="block">
+      <div class="row">
+        <button class="fly" data-fly="oregon">Oregon</button>
+        <button class="fly" data-fly="newberry">Newberry EGS</button>
+        <button class="fly" data-fly="alvord">Alvord / SE</button>
+        <button class="fly" data-fly="klamath">Klamath Falls</button>
+      </div>
+      <a class="fly cake-link" href="cake.html">Open layer-cake slice view →</a>
+    </section>
+
+    <section id="layers"></section>
+    <footer id="attrib"></footer>
+  </aside>
+
+  <aside id="legend"></aside>
+  <div id="toast" class="hidden"></div>
+  <script src="app.js"></script>
+</body>
+</html>

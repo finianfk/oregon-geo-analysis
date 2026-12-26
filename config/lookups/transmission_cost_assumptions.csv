@@ -1,0 +1,7 @@
+volt_min_kv,volt_max_kv,volt_band,typical_capacity_mw,new_line_cost_musd_per_mile_low,new_line_cost_musd_per_mile_high,interconnect_note
+0,99,<100 kV (sub-transmission),50-100,1.0,2.0,"Suitable for small binary plants (<~20 MW); limited headroom."
+100,161,100-161 kV,150-300,1.5,3.0,"Common utility interconnect level for 20-100 MW geothermal."
+162,287,230 kV,300-600,2.0,4.0,"Regional backbone; larger projects or clustered development."
+288,399,345 kV,600-1200,3.0,5.0,"Bulk transmission; interconnection studies typically longer."
+400,599,500 kV,1200-2500,4.0,7.0,"BPA/PacifiCorp bulk system (e.g., Pacific AC Intertie)."
+600,1100,DC / >500 kV,2000-3100,5.0,9.0,"Pacific DC Intertie; not a practical tap for single geothermal plants."

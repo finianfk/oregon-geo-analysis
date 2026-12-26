@@ -1,0 +1,115 @@
+{
+ "weights": {
+  "heat": 0.4,
+  "grid": 0.2,
+  "evidence": 0.15,
+  "faults": 0.1,
+  "land": 0.15
+ },
+ "land_scores": {
+  "leasable": 1.0,
+  "private_negotiation": 0.85,
+  "state_lease": 0.85,
+  "leasable_with_consent": 0.7,
+  "unknown": 0.5,
+  "restricted": 0.2,
+  "tribal_consent": 0.0,
+  "closed": 0.0
+ },
+ "threshold": 0.709,
+ "existing_plants": [
+  {
+   "id": "newberry",
+   "name": "Newberry superhot EGS",
+   "active": true,
+   "suitability": 0.7,
+   "scores": {
+    "heat": 0.61,
+    "evidence": 1.0,
+    "faults": 0.29,
+    "grid": 0.86,
+    "land": 0.7
+   },
+   "gradient_c_per_km": 103.1,
+   "km_to_grid": 9.1,
+   "km_to_fault": 18.0,
+   "km_to_spring": 6.0
+  },
+  {
+   "id": "neal",
+   "name": "Neal Hot Springs",
+   "active": true,
+   "suitability": 0.817,
+   "scores": {
+    "heat": 0.61,
+    "evidence": 1.0,
+    "faults": 0.95,
+    "grid": 1.0,
+    "land": 0.85
+   },
+   "gradient_c_per_km": 103.3,
+   "km_to_grid": 0.0,
+   "km_to_fault": 2.2,
+   "km_to_spring": 0.0
+  },
+  {
+   "id": "oit",
+   "name": "Oregon Tech campus plant",
+   "active": true,
+   "suitability": 0.746,
+   "scores": {
+    "heat": 0.69,
+    "evidence": 0.96,
+    "faults": 0.0,
+    "grid": 1.0,
+    "land": 0.85
+   },
+   "gradient_c_per_km": 112.4,
+   "km_to_grid": 0.0,
+   "km_to_fault": 51.5,
+   "km_to_spring": 3.2
+  },
+  {
+   "id": "paisley",
+   "name": "Paisley",
+   "active": false,
+   "suitability": 0.855,
+   "scores": {
+    "heat": 1.0,
+    "evidence": 0.48,
+    "faults": 0.96,
+    "grid": 0.8,
+    "land": 0.85
+   },
+   "gradient_c_per_km": 177.1,
+   "km_to_grid": 0.0,
+   "km_to_fault": 2.0,
+   "km_to_spring": 7.6
+  },
+  {
+   "id": "hammersley",
+   "name": "Hammersley Canyon",
+   "active": false,
+   "suitability": 0.976,
+   "scores": {
+    "heat": 1.0,
+    "evidence": 1.0,
+    "faults": 1.0,
+    "grid": 0.99,
+    "land": 0.85
+   },
+   "gradient_c_per_km": 161.3,
+   "km_to_grid": 1.0,
+   "km_to_fault": 0.0,
+   "km_to_spring": 1.4
+  }
+ ],
+ "criteria": {
+  "heat": "Apparent gradient: 30 \u00b0C/km scores 0, rising to 1 at 150 \u00b0C/km; scaled down where fewer than 3 wells (>=100 m) lie within ~15 km",
+  "evidence": "Hot spring (>=60 \u00b0C) or <2 Ma volcanic vent within 2 km scores 1, falling to 0 at 30 km; cooler springs count 60%",
+  "faults": "Mapped fault within 1 km scores 1, falling to 0 at 25 km (OGDC-8 fault coverage is uneven, so this has a low weight)",
+  "grid": ">=115 kV line within 1 km scores 1, falling to 0 at 60 km; 69-100 kV lines count 80%",
+  "land": "Geothermal access class of the land manager; wilderness, tribal lands and the Newberry monument excluded; ACEC halves the score"
+ },
+ "caveat": "A screening model from public data, not a resource assessment: it ranks places that look like today's sites. Field work (temperature-gradient wells, geophysics) is needed to confirm any of them."
+}

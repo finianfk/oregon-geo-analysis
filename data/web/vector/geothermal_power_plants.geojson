@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "geothermal_power_plants",
+"xy_coordinate_resolution": 1e-05,
+"features": [
+{ "type": "Feature", "properties": { "plantname": "Neal Hot Springs", "planttype": "Binary", "owner": "U.S. Geothermal, Inc.", "status": "Active", "capacity_m": 22.0, "fluidtemp": "121-149", "notes": "22-net MW air cooled" }, "geometry": { "type": "Point", "coordinates": [ -117.46341, 44.02228 ] } },
+{ "type": "Feature", "properties": { "plantname": "Pasley", "planttype": "Binary", "owner": "Surprise Valley Electrification Corp.", "status": "Under Construction", "capacity_m": 3.1, "fluidtemp": "104", "notes": null }, "geometry": { "type": "Point", "coordinates": [ -120.55983, 42.69679 ] } },
+{ "type": "Feature", "properties": { "plantname": "Hammersley Canyon", "planttype": "Binary", "owner": "ORMAT", "status": "Abandoned", "capacity_m": 2.0, "fluidtemp": "96", "notes": "Three SPS binary power units, 370 kWe each and three ORMAT binary units, each rated at 300 kWe" }, "geometry": { "type": "Point", "coordinates": [ -120.35477, 42.21294 ] } },
+{ "type": "Feature", "properties": { "plantname": "OIT", "planttype": "Binary", "owner": "Oregon Institute of Technology", "status": "Active", "capacity_m": 1.2, "fluidtemp": "91", "notes": null }, "geometry": { "type": "Point", "coordinates": [ -121.78114, 42.25421 ] } }
+]
+}

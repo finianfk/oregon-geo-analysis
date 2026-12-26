@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "newberry_site",
+"xy_coordinate_resolution": 1e-05,
+"features": [
+{ "type": "Feature", "properties": { "name": "Newberry EGS Demonstration - well NWG 55-29", "type": "EGS demonstration", "wellhead_elev_m": 1766.7 }, "geometry": { "type": "Point", "coordinates": [ -121.3159, 43.72614 ] } }
+]
+}

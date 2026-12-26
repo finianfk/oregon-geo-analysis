@@ -1,0 +1,83 @@
+:root {
+  --bg: rgba(14, 17, 22, 0.88);
+  --fg: #e8ecf1;
+  --muted: #9aa4b2;
+  --accent: #ff8c42;
+  --line: rgba(255, 255, 255, 0.1);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #05070a; color: var(--fg); overflow: hidden; }
+#map { position: absolute; inset: 0; }
+
+#panel {
+  position: absolute; top: 12px; left: 12px; bottom: 12px; width: 310px;
+  background: var(--bg); border: 1px solid var(--line); border-radius: 10px;
+  overflow-y: auto; padding: 14px 14px 8px; backdrop-filter: blur(6px); z-index: 2;
+  font-size: 13px;
+}
+#panel h1 { margin: 0; font-size: 18px; letter-spacing: 0.2px; }
+#panel .sub { margin: 2px 0 10px; color: var(--muted); font-size: 12px; }
+.block { border-top: 1px solid var(--line); padding: 10px 0; }
+.block label { display: block; margin: 6px 0; color: var(--muted); }
+.block label span { color: var(--fg); float: right; }
+select, input[type=range] { width: 100%; margin-top: 4px; }
+select { background: #1b212a; color: var(--fg); border: 1px solid var(--line); border-radius: 6px; padding: 5px; }
+.note { color: var(--muted); font-size: 11.5px; margin: 8px 0 0; line-height: 1.4; }
+.hidden { display: none !important; }
+
+.seg { display: flex; gap: 6px; }
+.seg button, .fly {
+  flex: 1; background: #1b212a; color: var(--fg); border: 1px solid var(--line);
+  border-radius: 6px; padding: 7px 6px; cursor: pointer; font-size: 12.5px;
+}
+.seg button.active { background: var(--accent); color: #111; border-color: var(--accent); font-weight: 600; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.fly:hover, .seg button:hover { border-color: var(--accent); }
+
+#layers .group { border-top: 1px solid var(--line); padding: 8px 0 4px; }
+#layers .group h3 {
+  margin: 0 0 4px; font-size: 11px; text-transform: uppercase; letter-spacing: 0.8px; color: var(--accent);
+}
+#layers .item { display: flex; align-items: center; gap: 7px; padding: 3px 0; cursor: pointer; }
+#layers .item input { margin: 0; accent-color: var(--accent); }
+#layers .item .sw { width: 10px; height: 10px; border-radius: 2px; flex: none; }
+#layers .item .count { margin-left: auto; color: var(--muted); font-size: 11px; }
+#layers .item.loading .count::after { content: " ⟳"; }
+
+#attrib { color: var(--muted); font-size: 10.5px; line-height: 1.4; border-top: 1px solid var(--line); padding-top: 8px; }
+
+#legend {
+  position: absolute; right: 12px; bottom: 28px; width: 260px; max-height: 60vh; overflow-y: auto;
+  background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px;
+  font-size: 12px; z-index: 2;
+}
+#legend:empty { display: none; }
+#legend h4 { margin: 8px 0 4px; font-size: 12px; }
+#legend h4:first-child { margin-top: 0; }
+#legend .cat { display: flex; align-items: center; gap: 6px; margin: 2px 0; color: var(--muted); }
+#legend .cat i { width: 11px; height: 11px; border-radius: 2px; display: inline-block; flex: none; }
+#legend .ramp { height: 10px; border-radius: 3px; }
+#legend .ends { display: flex; justify-content: space-between; color: var(--muted); font-size: 11px; }
+#legend .caveat { color: #ffb4a2; font-size: 11px; margin-top: 3px; }
+
+#toast {
+  position: absolute; top: 14px; left: 50%; transform: translateX(-50%); z-index: 3;
+  background: var(--bg); border: 1px solid var(--line); border-radius: 20px; padding: 6px 14px; font-size: 12.5px;
+}
+.deck-tooltip { max-width: 340px; font-size: 12px !important; line-height: 1.45; border-radius: 6px; }
+.deck-tooltip b { color: #ffd6a5; }
+
+/* narrow screens: panel becomes a collapsible drawer, legend sits above it */
+#panel-toggle { display: none; }
+@media (max-width: 760px) {
+  #panel { width: auto; right: 12px; bottom: auto; max-height: 55vh; }
+  #panel.collapsed { max-height: 46px; overflow: hidden; }
+  #panel-toggle {
+    display: block; position: absolute; top: 10px; right: 12px; background: none; border: 0;
+    color: var(--fg); font-size: 18px; cursor: pointer;
+  }
+  #legend { left: 12px; right: 12px; width: auto; max-height: 28vh; bottom: 12px; }
+}
+
+.cake-link { display: block; margin-top: 6px; text-align: center; text-decoration: none; }

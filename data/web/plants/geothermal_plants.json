@@ -1,0 +1,251 @@
+{
+  "as_of": "2026-12",
+  "note": "Curated plant profiles for the map's plant cards. Facts are from the cited sources; tax figures are computed in the map from the 'estimate' assumptions below and are rough planning estimates, not reported payments.",
+  "tax_rules": {
+    "cat": "Oregon Corporate Activity Tax: $250 + 0.57% of taxable Oregon commercial activity above $1M; taxpayers may subtract 35% of the greater of cost inputs or labor (ORS 317A).",
+    "federal_royalty": "Federal geothermal leases: royalty on electricity sales is 1.75% of gross proceeds for the first 10 years of production, 3.5% after (43 CFR 3211.17); 50% of federal geothermal receipts go to the state, 25% to the county (30 U.S.C. 1019).",
+    "property_tax": "Property tax on plants goes to the county and local districts, not the state, so it is not counted here."
+  },
+  "plants": [
+    {
+      "id": "newberry",
+      "name": "Newberry superhot EGS",
+      "place": "Newberry Volcano, Deschutes County",
+      "lon": -121.3159,
+      "lat": 43.72614,
+      "active": true,
+      "status": "Pilot in development",
+      "kind": "egs",
+      "type": "Enhanced geothermal system (EGS), superhot rock",
+      "operator": "Mazama Energy",
+      "operator_note": "Builds on the DOE-funded EGS demonstration AltaRock Energy ran at well 55-29 in 2012–2014.",
+      "capacity_label": "Not yet generating · ~15 MW pilot targeted, ~200 MW planned (company targets)",
+      "reservoir_temp_c": 331,
+      "well_depth_m": 3008,
+      "injector": "55-29 (existing well, reworked)",
+      "producer": "55A-29 (drilled 2025 to the same depth)",
+      "reservoir": "Hot, low-permeability volcanic rock opened up by hydraulic stimulation (fracturing). Mazama reported circulation between the two wells.",
+      "power_to": "No power sold yet and no buyer announced.",
+      "power_dest": "Grid (buyer not announced)",
+      "federal_lease": true,
+      "estimate": {
+        "scenario": "If the planned 200 MW build-out were running",
+        "mw": 200,
+        "capacity_factor": 0.9,
+        "price_usd_mwh": 80,
+        "cat_exempt": false,
+        "price_note": "Assumed wholesale price; no contract has been announced."
+      },
+      "sources": [
+        {
+          "label": "ThinkGeoEnergy: Mazama develops 331 °C EGS at Newberry",
+          "url": "https://www.thinkgeoenergy.com/mazama-energy-develops-331-c-enhanced-geothermal-system-at-newberry-oregon/"
+        },
+        {
+          "label": "ESG Today: Mazama raises $135M",
+          "url": "https://www.esgtoday.com/superhot-geothermal-startup-mazama-raises-135-million/"
+        },
+        {
+          "label": "Mazama Energy",
+          "url": "https://mazamaenergy.com/"
+        }
+      ]
+    },
+    {
+      "id": "neal",
+      "name": "Neal Hot Springs",
+      "place": "Near Vale, Malheur County",
+      "lon": -117.46341,
+      "lat": 44.02228,
+      "active": true,
+      "status": "Operating since Nov 2012",
+      "kind": "hydrothermal",
+      "type": "Hydrothermal, air-cooled binary plant",
+      "operator": "Ormat Technologies",
+      "operator_note": "Built by U.S. Geothermal; Ormat bought U.S. Geothermal in April 2018.",
+      "capacity_mw": 22,
+      "capacity_label": "22 MW net (design annual average) · three 12.2 MW gross modules",
+      "reservoir_temp_c": 149,
+      "reservoir_temp_label": "121–149 °C fluid",
+      "well_depth_m": 850,
+      "well_depth_approx": true,
+      "injector": "Injection wells return cooled brine to the reservoir",
+      "producer": "Production wells feed hot brine to the binary units",
+      "reservoir": "Naturally permeable, fractured hydrothermal reservoir: hot water already flows through the rock, so no fracturing is needed.",
+      "power_to": "Idaho Power, under a 25-year power purchase agreement (2012–2036), serving its southern Idaho and eastern Oregon customers.",
+      "power_dest": "Idaho Power",
+      "federal_lease": false,
+      "estimate": {
+        "scenario": "At the design output",
+        "mw": 22,
+        "capacity_factor": 1.0,
+        "price_usd_mwh": 110,
+        "cat_exempt": false,
+        "price_note": "Idaho Power contract: $96/MWh flat from 2012, about $118/MWh levelized over 25 years."
+      },
+      "sources": [
+        {
+          "label": "ThinkGeoEnergy: Idaho Power PPA for Neal Hot Springs",
+          "url": "https://www.thinkgeoenergy.com/us-geothermal-signs-new-ppa-with-idaho-power-for-neal-hot-spring/"
+        },
+        {
+          "label": "U.S. Geothermal 10-K (FY2013)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001172136/000106299314001574/form10k.htm"
+        },
+        {
+          "label": "ThinkGeoEnergy: Ormat closes U.S. Geothermal deal",
+          "url": "https://www.thinkgeoenergy.com/ormat-integrating-u-s-geothermal-into-its-business-with-closure-of-deal/"
+        }
+      ]
+    },
+    {
+      "id": "oit",
+      "name": "Oregon Tech campus plant",
+      "place": "Klamath Falls",
+      "lon": -121.78114,
+      "lat": 42.25421,
+      "active": true,
+      "status": "Operating (2010 and 2014 units)",
+      "kind": "hydrothermal",
+      "type": "Hydrothermal, binary (ORC) combined heat and power",
+      "operator": "Oregon Institute of Technology",
+      "operator_note": "A public university: the plant powers and heats its own campus.",
+      "capacity_mw": 2.03,
+      "capacity_label": "≈2 MW: a 280 kW unit (2010) plus a 1.75 MW plant",
+      "reservoir_temp_c": 91,
+      "reservoir_temp_label": "≈91 °C fluid",
+      "well_depth_m": 1600,
+      "well_depth_approx": true,
+      "injector": "Spent water is reinjected",
+      "producer": "Campus production wells",
+      "reservoir": "Naturally permeable hydrothermal aquifer under Klamath Falls; the same hot water also heats campus buildings.",
+      "power_to": "Used on campus: with solar, it lets Oregon Tech make all its power onsite from renewables.",
+      "power_dest": "Oregon Tech campus",
+      "federal_lease": false,
+      "estimate": {
+        "scenario": "Public university",
+        "mw": 2.03,
+        "capacity_factor": 0.7,
+        "price_usd_mwh": 80,
+        "cat_exempt": true,
+        "price_note": "Power the campus doesn't have to buy (price is an assumption)."
+      },
+      "sources": [
+        {
+          "label": "ThinkGeoEnergy: Oregon Tech contracts 1.75 MW plant",
+          "url": "https://www.thinkgeoenergy.com/oregon-tech-contracts-installation-of-1-75-mw-geothermal-power-plant/"
+        },
+        {
+          "label": "Energy Trust of Oregon: all-renewable campus",
+          "url": "https://blog.energytrust.org/oregon-tech-first-in-the-nation-to-power-campus-with-onsite-renewable-energy/"
+        },
+        {
+          "label": "ORNL CHP project profile",
+          "url": "https://chptap.ornl.gov/profile/174/OIT_ORC-Project_Profile.pdf"
+        }
+      ]
+    },
+    {
+      "id": "paisley",
+      "name": "Paisley",
+      "place": "Paisley, Lake County",
+      "lon": -120.55983,
+      "lat": 42.69679,
+      "active": false,
+      "status": "Listed out of service",
+      "kind": "hydrothermal",
+      "type": "Hydrothermal, binary plant",
+      "operator": "Surprise Valley Electrification Corp.",
+      "operator_note": "Electric co-op; DOE published its 2016 operating data.",
+      "capacity_mw": 3.1,
+      "capacity_label": "≈3 MW (design)",
+      "reservoir_temp_c": 104,
+      "reservoir_temp_label": "≈104 °C fluid",
+      "well_depth_m": 600,
+      "well_depth_approx": true,
+      "injector": "Injection well",
+      "producer": "Production well",
+      "reservoir": "Naturally permeable hydrothermal reservoir.",
+      "power_to": "Planned sale to PacifiCorp; the plant is listed as out of service in the 2023 power-plant inventory.",
+      "power_dest": "PacifiCorp (planned)",
+      "federal_lease": false,
+      "estimate": {
+        "scenario": "Out of service",
+        "mw": 0,
+        "capacity_factor": 0,
+        "price_usd_mwh": 0,
+        "cat_exempt": false,
+        "price_note": ""
+      },
+      "sources": [
+        {
+          "label": "DOE GDR: Paisley 2016 operational information",
+          "url": "https://gdr.openei.org/submissions/912"
+        },
+        {
+          "label": "ThinkGeoEnergy: Paisley plant",
+          "url": "https://www.thinkgeoenergy.com/paisley-plant-in-oregon-might-be-operative-this-summer/"
+        }
+      ]
+    },
+    {
+      "id": "hammersley",
+      "name": "Hammersley Canyon",
+      "place": "Lake County",
+      "lon": -120.35477,
+      "lat": 42.21294,
+      "active": false,
+      "status": "Abandoned",
+      "kind": "hydrothermal",
+      "type": "Hydrothermal, small binary units",
+      "operator": "ORMAT (historic)",
+      "operator_note": "Three 370 kW SPS units and three 300 kW ORMAT units, per DOGAMI (2012).",
+      "capacity_mw": 2.0,
+      "capacity_label": "≈2 MW (historic)",
+      "reservoir_temp_c": 96,
+      "reservoir_temp_label": "≈96 °C fluid",
+      "well_depth_m": 500,
+      "well_depth_approx": true,
+      "injector": "–",
+      "producer": "–",
+      "reservoir": "Naturally permeable hydrothermal reservoir.",
+      "power_to": "Not operating.",
+      "power_dest": "–",
+      "federal_lease": false,
+      "estimate": {
+        "scenario": "Not operating",
+        "mw": 0,
+        "capacity_factor": 0,
+        "price_usd_mwh": 0,
+        "cat_exempt": false,
+        "price_note": ""
+      },
+      "sources": [
+        {
+          "label": "DOGAMI GTILO: Oregon geothermal power plants (2012)",
+          "url": "https://www.oregon.gov/dogami/gtilo/data/ORGPP-Release-1.zip"
+        }
+      ]
+    }
+  ],
+  "lcoe_benchmarks": {
+    "hydrothermal": {
+      "low": 66,
+      "high": 109,
+      "label": "Typical unsubsidized cost for new geothermal",
+      "source": {
+        "label": "Lazard LCOE+ 2025 (via Statista)",
+        "url": "https://www.statista.com/chart/35117/levelized-cost-of-energy-generation-by-source"
+      }
+    },
+    "egs": {
+      "low": 119,
+      "high": 119,
+      "label": "Estimated unsubsidized cost for a theoretical 1 GW enhanced geothermal project",
+      "source": {
+        "label": "Project InnerSpace, Powering the AI Revolution",
+        "url": "https://projectinnerspace.org/resources/Powering-the-AI-Revolution.pdf"
+      }
+    }
+  }
+}
